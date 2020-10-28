@@ -6,7 +6,7 @@ This module currently consists of four analyses, each of these is highlighted be
 ## Process capability
 
 ## Process control
-
+[Click here to see the updates for this analysis.](processControl)
 ## Measurement system analysis
 
 ## Design of experiments
