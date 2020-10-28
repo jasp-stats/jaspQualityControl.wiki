@@ -13,3 +13,4 @@ This module currently consists of four analyses, each of these is highlighted be
 [Click here to see the updates for this analysis.](measurementSystemAnalysis)
 
 ## Design of experiments
+[Click here to see the updates for this analysis.](designOfExperiments)
