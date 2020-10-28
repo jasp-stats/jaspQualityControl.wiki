@@ -7,6 +7,8 @@ This module currently consists of four analyses, each of these is highlighted be
 
 ## Process control
 [Click here to see the updates for this analysis.](processControl)
+
 ## Measurement system analysis
+[Click here to see the updates for this analysis.](measurementSystemAnalysis)
 
 ## Design of experiments
