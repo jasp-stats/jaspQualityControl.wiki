@@ -25,7 +25,7 @@ Quick links:
 ## Measurement system analysis
 [Click here to see the weekly updates for this analysis.](measurementSystemAnalysis)
 
-![msa](https://user-images.githubusercontent.com/25059399/97413705-64b34a80-1903-11eb-8d43-d6c5c98755d9.png)
+![msa](https://user-images.githubusercontent.com/61797391/98275954-8eb8dc80-1f95-11eb-9cf6-1c59fbd28351.PNG)
 
 ## Design of experiments
 [Click here to see the weekly updates for this analysis.](designOfExperiments)
