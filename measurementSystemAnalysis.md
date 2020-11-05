@@ -77,15 +77,15 @@ Output (R):
 #### Update 06-11-2020
 
 Interface (QML): 
--Restructured layout of analysis (e.g. Iso Plot separate from range method)
+- Restructured layout of analysis (e.g. Iso Plot separate from range method)
 
 
 Output (R): 
--Added functionality to read dataset
--Added basic functionality for Iso Plot
--Added table for r&R results
--Added Operator vs Operator scatterplot
--Added Operators vs Part scatterplot
+- Added functionality to read dataset
+- Added basic functionality for Iso Plot
+- Added table for r&R results
+- Added Operator vs Operator scatterplot
+- Added Operators vs Part scatterplot
 
 
 #### Update 30-10-2020
