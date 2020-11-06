@@ -67,14 +67,18 @@ Output (R):
 #### Update 06-11-2020
 
 Interface (QML): 
+- Add probability plot check box temporarily (later will be moved to the PRocess Capability section)
 
 Output (R): 
+- Probability plot based on the median rank. 
+- Corresponding table summarizing descriptives (mean, N SD) and AD normality test (P-value and statistic). 
 
 #### Update 30-10-2020
 
 Interface (QML): 
 
 Output (R): 
+- Added functionality to read datasets and PRocess IDs. 
 
 #### Update 23-10-2020
  
