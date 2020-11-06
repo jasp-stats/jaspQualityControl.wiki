@@ -20,7 +20,7 @@ Quick links:
 ## Process control
 [Click here to see the weekly updates for this analysis.](processControl)
 
-![pco](https://user-images.githubusercontent.com/25059399/97413588-40f00480-1903-11eb-9e62-9a6af881a0bd.png)
+![pco](https://github.com/jasp-stats/jaspProcessControl/issues/10#issuecomment-723147253)
 
 ## Measurement system analysis
 [Click here to see the weekly updates for this analysis.](measurementSystemAnalysis)
