@@ -62,8 +62,17 @@ Output (R):
 #### Update 06-11-2020
 
 Interface (QML): 
+* Changed input variables to "Diameter" and "Subgroups"
+* Added an integer field to enter the upper specification limit
+* Added an integer field to enter the lower specification limit
+* Added an integer field to enter the target value
 
 Output (R): 
+* Created basic structure of the capability analyses 
+* Added functionality to read dataset
+* Added Process data table for initial capability study
+* Added Process data table for follow-up capability study
+
 
 #### Update 30-10-2020
 
