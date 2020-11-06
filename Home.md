@@ -15,7 +15,7 @@ Quick links:
 ## Process capability
 [Click here to see the weekly updates for this analysis.](processCapability)
 
-![pca](https://user-images.githubusercontent.com/25059399/97413532-30d82500-1903-11eb-87fa-bee3466c6a52.png)
+![pca](https://user-images.githubusercontent.com/70953049/98388069-8b375b00-2052-11eb-935c-41449881e98e.png)
 
 ## Process control
 [Click here to see the weekly updates for this analysis.](processControl)
