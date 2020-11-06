@@ -77,6 +77,17 @@ Output (R):
 #### Update 30-10-2020
 
 Interface (QML): 
+In a Section for the "Initial Process Capability Study":
+* Added Checkbox for X-bar Chart
+* Added Checkbox for the Normal Probability Plot
+* Added Checkbox for the Histogram
+* Added Checkbox for the Process Capability of Diameter
+
+In a Section for the "Follow-up Process Capability Study":
+* Added Checkbox for X-bar Chart
+* Added Checkbox for the Normal Probability Plot
+* Added Checkbox for the Histogram
+* Added Checkbox for the Process Capability of Diameter
 
 Output (R): 
 
