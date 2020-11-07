@@ -23,7 +23,7 @@ Quick links:
 ![1](https://user-images.githubusercontent.com/71082046/98385010-c9cb1680-204e-11eb-942e-591e69641b0f.JPG)
 
 ## Measurement systems analysis
-[Click here to see the weekly updates for this analysis.](measurementSystemAnalysis)
+[Click here to see the weekly updates for this analysis.](measurementSystemsAnalysis)
 
 ![msa](https://user-images.githubusercontent.com/61797391/98275954-8eb8dc80-1f95-11eb-9cf6-1c59fbd28351.PNG)
 
