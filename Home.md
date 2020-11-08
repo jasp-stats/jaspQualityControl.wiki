@@ -3,7 +3,7 @@
 
 This module currently consists of four analyses, each of these is highlighted below.
 
-![module](https://user-images.githubusercontent.com/25059399/97413485-20c04580-1903-11eb-84e0-1bb0d980a2bd.png)
+![module](https://user-images.githubusercontent.com/25059399/98463187-ca33f080-21b9-11eb-86d7-6dc6807714ef.png)
 
 Quick links:
 - [Process capability](#process-capability)
