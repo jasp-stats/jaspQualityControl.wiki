@@ -67,18 +67,18 @@ Output (R):
 Interface (QML): 
 
 Output (R): 
--Added R Chart by Operator
--Added X Bar Chart by Operator
+- Added R Chart by Operator
+- Added X Bar Chart by Operator
 
 #### Update 13-11-2020
 
 Interface (QML): 
 
 Output (R): 
--Added Measurement Interaction Graph
--Added Measurement by Part Graph
--Added Measurement by Operator Graph
--Added first functionality to Gauge r&R ANOVA
+- Added Measurement Interaction Graph
+- Added Measurement by Part Graph
+- Added Measurement by Operator Graph
+- Added first functionality to Gauge r&R ANOVA
 
 #### Update 06-11-2020
 
