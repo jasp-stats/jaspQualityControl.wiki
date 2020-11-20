@@ -64,15 +64,11 @@ Output (R):
 
 #### Update 20-11-2020
 
-Interface (QML): 
-
 Output (R): 
 - Added R Chart by Operator
 - Added X Bar Chart by Operator
 
 #### Update 13-11-2020
-
-Interface (QML): 
 
 Output (R): 
 - Added Measurement Interaction Graph
@@ -92,13 +88,6 @@ Output (R):
 - Added table for r&R results
 - Added Operator vs Operator scatterplot
 - Added Operators vs Part scatterplot
-
-
-#### Update 30-10-2020
-
-Interface (QML): 
-
-Output (R): 
 
 #### Update 23-10-2020
  
@@ -121,5 +110,3 @@ Interface (QML):
 - Add checkbox for Kendall's Tau to section "Attribute Agreement Analysis".
 - Add checkbox for Chi Square to section "Attribute Agreement Analysis".
 - Add checkbox for Graphs to section "Attribute Agreement Analysis".
-
-Output (R): 
