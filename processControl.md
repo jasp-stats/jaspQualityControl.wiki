@@ -1,4 +1,4 @@
-# Process Control Analysis
+# Control Charts
 
 ## Current features as of 28-10-2020
 :heavy_check_mark: = Implemented, :clock1: = In progress, :warning: = Requires help/feedback
