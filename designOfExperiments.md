@@ -24,8 +24,12 @@ Output (R):
 #### Update 11-12-2020
 
 Interface (QML): 
+- Created a bare-bones analysis that can be extended
 
 Output (R): 
+- Create a table with available factorial designs
+- Create a table that shows the selected design options
+- Create a table that previews the selected design
 
 #### Update 04-12-2020
 
