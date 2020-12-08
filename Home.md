@@ -1,4 +1,4 @@
-# Overview of the Process Control module for JASP
+# Overview of the Quality Control module for JASP
 
 
 This module currently consists of four analyses, each of these is highlighted below.
