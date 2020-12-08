@@ -30,5 +30,4 @@ Quick links:
 ## Design of experiments
 [Click here to see the weekly updates for this analysis.](designOfExperiments)
 
-![doe](https://user-images.githubusercontent.com/25059399/97413756-7563c080-1903-11eb-940d-24bedcfa4afe.png)
-
+![doe](https://user-images.githubusercontent.com/25059399/101484902-a0a5ea80-395a-11eb-8f4d-547a6e85da53.png)
