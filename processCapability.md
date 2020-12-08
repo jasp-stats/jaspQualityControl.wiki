@@ -1,4 +1,4 @@
-# Process Capability
+# Process Capability Studies
 
 ## Current features as of 28-10-2020
 
