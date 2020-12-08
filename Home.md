@@ -6,9 +6,9 @@ This module currently consists of four analyses, each of these is highlighted be
 ![module](https://user-images.githubusercontent.com/25059399/101484986-c92de480-395a-11eb-904c-0f3cbe72f7ae.png)
 
 Quick links:
+- [Measurement system analysis](#measurement-system-analysis)
 - [Process capability](#process-capability)
 - [Process control](#process-control)
-- [Measurement system analysis](#measurement-system-analysis)
 - [Design of experiments](#design-of-experiments)
 
 
