@@ -19,7 +19,7 @@ Quick links:
 ## Control Charts
 [Click here to see the weekly updates for this analysis.](processControl)
 
-![1](https://user-images.githubusercontent.com/71082046/98385010-c9cb1680-204e-11eb-942e-591e69641b0f.JPG)
+![wiki_8_1_2021](https://user-images.githubusercontent.com/71082046/104015959-adb23580-51b5-11eb-8bc7-093088d244b3.PNG)
 
 ## Process Capability Studies
 [Click here to see the weekly updates for this analysis.](processCapability)
