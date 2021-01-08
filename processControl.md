@@ -16,53 +16,13 @@
 
 ## Timeline
 
-#### Update 01-01-2020
+#### Update 08-01-2021
 
 Interface (QML): 
-
-Output (R): 
-
-#### Update 25-12-2020
-
-Interface (QML): 
-
-Output (R): 
-
-#### Update 11-12-2020
-
-Interface (QML): 
-
-Output (R): 
-
-#### Update 04-12-2020
-
-Interface (QML): 
-
-Output (R): 
-
-#### Update 06-11-2020
-
-Interface (QML): 
-
-Output (R): 
-
-#### Update 27-11-2020
-
-Interface (QML): 
-
-Output (R): 
-
-#### Update 20-11-2020
-
-Interface (QML): 
-
-Output (R): 
-
-#### Update 13-11-2020
-
-Interface (QML): 
-
-Output (R): 
+- Division of measurements into variables and attributes. 
+- Layout of the plots' checkboxes is ordered into three columns. 
+Output (R):
+- Addition of the P plot.  
 
 #### Update 06-11-2020
 
